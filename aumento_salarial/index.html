@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aumento Salarial - Visual</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Calculadora de Aumento Salarial</h2>
+        <label for="salarioInicial">Salário inicial:</label>
+        <input type="number" id="salarioInicial" placeholder="Digite o salário inicial" step="0.01">
+        <button id="calcularBtn">Calcular</button>
+
+        <div id="resultado"></div>
+
+        <table id="tabelaSalarios">
+            <thead>
+                <tr>
+                    <th>Ano</th>
+                    <th>Salário</th>
+                    <th>Percentual de aumento</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <canvas id="graficoSalarios" style="margin-top:20px;"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
